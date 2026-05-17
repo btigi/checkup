@@ -1,0 +1,13 @@
+[
+	{
+		"name": "Something Ping",
+		"url": "https://something.com",
+		"type": "ping"
+	},
+	{
+		"name": "Something Content",
+		"url": "https://something.com",
+		"type": "content",
+		"expectedContent": "Something"
+	}
+]
